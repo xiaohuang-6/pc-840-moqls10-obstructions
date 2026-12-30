@@ -1,6 +1,8 @@
 {
   "all_checks_passed": true,
   "all_dual_certs_exact": true,
+  "hash515_eq3_k2_formula": "L_a + L_b >= (n - m)*(3*m - n)/2",
+  "hash515_eq3_k2_t_square_sum_formula": "sum_a L_a >= t*(n - m)*(3*m - n)/4",
   "n10_m4_single_subsquare_S1_lower_eigenvalue": 1,
   "n10_m4_single_subsquare_mate_min_leakage": "6",
   "n10_m4_single_subsquare_min_rank_S1": 10,
@@ -62,8 +64,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "0",
       "m": 1,
-      "min_L1_L2": "0"
+      "min_L1_L2": "0",
+      "two_times_single_rank_bound": "0"
     },
     {
       "dual_cert": {
@@ -122,8 +126,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "0",
       "m": 2,
-      "min_L1_L2": "0"
+      "min_L1_L2": "0",
+      "two_times_single_rank_bound": "0"
     },
     {
       "dual_cert": {
@@ -182,8 +188,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "0",
       "m": 3,
-      "min_L1_L2": "0"
+      "min_L1_L2": "0",
+      "two_times_single_rank_bound": "0"
     },
     {
       "dual_cert": {
@@ -242,8 +250,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "6",
       "m": 4,
-      "min_L1_L2": "6"
+      "min_L1_L2": "6",
+      "two_times_single_rank_bound": "0"
     },
     {
       "dual_cert": {
@@ -302,8 +312,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "25/2",
       "m": 5,
-      "min_L1_L2": "25/2"
+      "min_L1_L2": "25/2",
+      "two_times_single_rank_bound": "0"
     },
     {
       "dual_cert": {
@@ -364,8 +376,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "16",
       "m": 6,
-      "min_L1_L2": "16"
+      "min_L1_L2": "16",
+      "two_times_single_rank_bound": "16"
     },
     {
       "dual_cert": {
@@ -426,8 +440,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "33/2",
       "m": 7,
-      "min_L1_L2": "24"
+      "min_L1_L2": "24",
+      "two_times_single_rank_bound": "24"
     },
     {
       "dual_cert": {
@@ -488,8 +504,10 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "14",
       "m": 8,
-      "min_L1_L2": "24"
+      "min_L1_L2": "24",
+      "two_times_single_rank_bound": "24"
     },
     {
       "dual_cert": {
@@ -550,12 +568,15 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_bound": "17/2",
       "m": 9,
-      "min_L1_L2": "16"
+      "min_L1_L2": "16",
+      "two_times_single_rank_bound": "16"
     }
   ],
   "n10_t3_by_m": [
     {
+      "binding_bound_source": "trivial",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -749,16 +770,17 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_given_L1_zero": "0",
+      "hash515_eq3_k2_pairwise_sum_bound": "0",
+      "hash515_eq3_k3_bound": "0",
       "m": 1,
       "min_L1_L2_L3": "0",
       "min_L1_L2_L3_float": 0.0,
       "min_L1_L2_L3_given_L1_zero": "0",
-      "pairwise_spectral_bound": "0",
-      "strictly_beats_titov_style": false,
-      "three_times_single_rank_bound": "0",
-      "titov_style_bound": "0"
+      "three_times_single_rank_bound": "0"
     },
     {
+      "binding_bound_source": "trivial",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -952,16 +974,17 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_given_L1_zero": "0",
+      "hash515_eq3_k2_pairwise_sum_bound": "0",
+      "hash515_eq3_k3_bound": "0",
       "m": 2,
       "min_L1_L2_L3": "0",
       "min_L1_L2_L3_float": 0.0,
       "min_L1_L2_L3_given_L1_zero": "0",
-      "pairwise_spectral_bound": "0",
-      "strictly_beats_titov_style": false,
-      "three_times_single_rank_bound": "0",
-      "titov_style_bound": "0"
+      "three_times_single_rank_bound": "0"
     },
     {
+      "binding_bound_source": "hash515_eq3_k3_direct",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -1155,16 +1178,17 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_given_L1_zero": "0",
+      "hash515_eq3_k2_pairwise_sum_bound": "0",
+      "hash515_eq3_k3_bound": "14/3",
       "m": 3,
       "min_L1_L2_L3": "14/3",
       "min_L1_L2_L3_float": 4.666666666666667,
       "min_L1_L2_L3_given_L1_zero": "14/3",
-      "pairwise_spectral_bound": "0",
-      "strictly_beats_titov_style": false,
-      "three_times_single_rank_bound": "0",
-      "titov_style_bound": "14/3"
+      "three_times_single_rank_bound": "0"
     },
     {
+      "binding_bound_source": "hash515_eq3_k3_direct",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -1358,16 +1382,17 @@
           "0"
         ]
       },
+      "hash515_eq3_k2_given_L1_zero": "12",
+      "hash515_eq3_k2_pairwise_sum_bound": "9",
+      "hash515_eq3_k3_bound": "12",
       "m": 4,
       "min_L1_L2_L3": "12",
       "min_L1_L2_L3_float": 12.0,
       "min_L1_L2_L3_given_L1_zero": "12",
-      "pairwise_spectral_bound": "9",
-      "strictly_beats_titov_style": false,
-      "three_times_single_rank_bound": "0",
-      "titov_style_bound": "12"
+      "three_times_single_rank_bound": "0"
     },
     {
+      "binding_bound_source": "hash515_eq3_k2_pairwise_sum",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -1561,16 +1586,17 @@
           "-9"
         ]
       },
+      "hash515_eq3_k2_given_L1_zero": "25",
+      "hash515_eq3_k2_pairwise_sum_bound": "75/4",
+      "hash515_eq3_k3_bound": "50/3",
       "m": 5,
       "min_L1_L2_L3": "75/4",
       "min_L1_L2_L3_float": 18.75,
       "min_L1_L2_L3_given_L1_zero": "25",
-      "pairwise_spectral_bound": "75/4",
-      "strictly_beats_titov_style": true,
-      "three_times_single_rank_bound": "0",
-      "titov_style_bound": "50/3"
+      "three_times_single_rank_bound": "0"
     },
     {
+      "binding_bound_source": "tied_k2_pairwise_and_single_rank",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -1671,16 +1697,17 @@
         ]
       },
       "dual_cert_L1_zero": null,
+      "hash515_eq3_k2_given_L1_zero": null,
+      "hash515_eq3_k2_pairwise_sum_bound": "24",
+      "hash515_eq3_k3_bound": "56/3",
       "m": 6,
       "min_L1_L2_L3": "24",
       "min_L1_L2_L3_float": 24.0,
       "min_L1_L2_L3_given_L1_zero": null,
-      "pairwise_spectral_bound": "24",
-      "strictly_beats_titov_style": true,
-      "three_times_single_rank_bound": "24",
-      "titov_style_bound": "56/3"
+      "three_times_single_rank_bound": "24"
     },
     {
+      "binding_bound_source": "single_rank",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -1781,16 +1808,17 @@
         ]
       },
       "dual_cert_L1_zero": null,
+      "hash515_eq3_k2_given_L1_zero": null,
+      "hash515_eq3_k2_pairwise_sum_bound": "99/4",
+      "hash515_eq3_k3_bound": "18",
       "m": 7,
       "min_L1_L2_L3": "36",
       "min_L1_L2_L3_float": 36.0,
       "min_L1_L2_L3_given_L1_zero": null,
-      "pairwise_spectral_bound": "99/4",
-      "strictly_beats_titov_style": true,
-      "three_times_single_rank_bound": "36",
-      "titov_style_bound": "18"
+      "three_times_single_rank_bound": "36"
     },
     {
+      "binding_bound_source": "single_rank",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -1891,16 +1919,17 @@
         ]
       },
       "dual_cert_L1_zero": null,
+      "hash515_eq3_k2_given_L1_zero": null,
+      "hash515_eq3_k2_pairwise_sum_bound": "21",
+      "hash515_eq3_k3_bound": "44/3",
       "m": 8,
       "min_L1_L2_L3": "36",
       "min_L1_L2_L3_float": 36.0,
       "min_L1_L2_L3_given_L1_zero": null,
-      "pairwise_spectral_bound": "21",
-      "strictly_beats_titov_style": true,
-      "three_times_single_rank_bound": "36",
-      "titov_style_bound": "44/3"
+      "three_times_single_rank_bound": "36"
     },
     {
+      "binding_bound_source": "single_rank",
       "dual_cert": {
         "check": {
           "dual_signs_exact": true,
@@ -2001,17 +2030,16 @@
         ]
       },
       "dual_cert_L1_zero": null,
+      "hash515_eq3_k2_given_L1_zero": null,
+      "hash515_eq3_k2_pairwise_sum_bound": "51/4",
+      "hash515_eq3_k3_bound": "26/3",
       "m": 9,
       "min_L1_L2_L3": "24",
       "min_L1_L2_L3_float": 24.0,
       "min_L1_L2_L3_given_L1_zero": null,
-      "pairwise_spectral_bound": "51/4",
-      "strictly_beats_titov_style": true,
-      "three_times_single_rank_bound": "24",
-      "titov_style_bound": "26/3"
+      "three_times_single_rank_bound": "24"
     }
   ],
-  "pairwise_spectral_formula": "L_a + L_b >= (n - m)*(3*m - n)/2",
   "quantum_bruck_bose_excluded_m_n10_t2": [
     4,
     5,
@@ -2034,6 +2062,5 @@
     "n8_m4_t2_lp": "8",
     "n8_m4_t3_lp": "12"
   },
-  "t_square_spectral_formula": "sum_a L_a >= t*(n - m)*(3*m - n)/4",
-  "theorem": "Theorem 3: Quantum Bruck-Bose bound n >= (t+1)m, pairwise spectral leakage floor, and exact m=1..9 LP polytope for 3-MOQLS(10)"
+  "theorem": "Theorem 3: Consequences of #515 Eq. (3) (k=2,3) and single-square rank bound, sharpness witnesses, and exact m=1..9 LP polytope for 3-MOQLS(10)"
 }

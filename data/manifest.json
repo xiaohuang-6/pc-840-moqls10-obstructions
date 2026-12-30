@@ -14,8 +14,8 @@
       "size_bytes": 473
     },
     "README.md": {
-      "sha256": "ef84ebfaf1450661fbc9374ed7aa1a56984c377482a51ef11e8531e3f80c7623",
-      "size_bytes": 5131
+      "sha256": "6551e4f132a93e6c37e6d94e996467e929fc619f96a1844f1c035b051b2b24dc",
+      "size_bytes": 5798
     },
     "cpp/pc840_crosscheck.cpp": {
       "sha256": "2f094b945b5c7937fa2cf26068d2a3b176372d630c4862ad0ad7d9afaff9fd12",
@@ -38,8 +38,8 @@
       "size_bytes": 349656
     },
     "data/results_t3.json": {
-      "sha256": "99c21cb56008a1684b885e23b61c569f90064d1c55d94f2c555470df801def36",
-      "size_bytes": 34551
+      "sha256": "78e369b62c8d557d5a790e26af876a76829591afaa48716a3f9ad0870126eae7",
+      "size_bytes": 35865
     },
     "data/results_t4.json": {
       "sha256": "433f8c8c05b52e287676dc44638c4185849b8591535e00980e7a65d757e3175b",
@@ -50,8 +50,8 @@
       "size_bytes": 1777
     },
     "proof.md": {
-      "sha256": "db455d1ddc39cd2789455c78c82ed0706b40b998b2d5c608377fb74e181828a7",
-      "size_bytes": 22630
+      "sha256": "80e221f80b173aaf488f05f1d7fe67a47ca39dff6b245fc9b8436efa1476d93d",
+      "size_bytes": 25622
     },
     "scripts/common.py": {
       "sha256": "13bc0375bde995c42a432c5fc75fd59a09b3d7e7eb3cf127ecd09d52c40e1ef9",
@@ -66,8 +66,8 @@
       "size_bytes": 12191
     },
     "scripts/prove_theorem_3.py": {
-      "sha256": "95010dad64304f04e1799bcf494ecf2e303807ebafaffc02a730e9a160503596",
-      "size_bytes": 10093
+      "sha256": "72cdc3fd8e91a4fdcd7c594f8597b9ad95e5d92900273f79f6fec090d5365ecb",
+      "size_bytes": 11726
     },
     "scripts/prove_theorem_4.py": {
       "sha256": "b396d28a8ee1dd53f6ceb3312b0ca779f778a2996613f53d70aee2c9496a9b12",
@@ -82,8 +82,8 @@
       "size_bytes": 3130
     },
     "scripts/verify_all.py": {
-      "sha256": "60f5b05ca201f775f65a0d60df33bc51b6510873c496192c35f1ec70d1f1feef",
-      "size_bytes": 19777
+      "sha256": "c4150bc92c324b46763239e3abd4a2a72d8b6f910a4ec5bdc2c5d3386468b143",
+      "size_bytes": 21134
     }
   },
   "problem": "PC-840",

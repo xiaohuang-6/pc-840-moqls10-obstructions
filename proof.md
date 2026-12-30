@@ -47,18 +47,19 @@ Let $(Q^{(1)},\dots,Q^{(t)})$ be any $t\text{-}\mathrm{MOQLS}(n)$ with $n \ge 2$
 
 ## Theorem 2 — Unaligned Subsquare Parity/Trace Obstruction and Overlap-Leakage Atlas
 
-**Lemma 2.1 (Pairwise Spectral Complement Inequality).** For any `2-MOQLS(n)` $(Q^{(a)}, Q^{(b)})$, any $m \times m$ block $B = R \times C$ ($1 \le m \le n-1$), and any $m$-dimensional subspaces $V_a, V_b \subset \mathbb{C}^n$ with leakages $L_a = L_a(B, V_a)$ and $L_b = L_b(B, V_b)$:
+**Lemma 2.1 (Nonzero-Leakage Operator Extension of `#515` Eq. (1) and `#515` Eq. (3) at $k=2$).** For any `2-MOQLS(n)` $(Q^{(a)}, Q^{(b)})$, any $m \times m$ block $B = R \times C$ ($1 \le m \le n-1$), and any $m$-dimensional subspaces $V_a, V_b \subset \mathbb{C}^n$ with leakages $L_a = L_a(B, V_a)$ and $L_b = L_b(B, V_b)$:
 $$S_B^{(b)} + L_a I_n \succeq \frac{3m - n}{2} I_n, \qquad 2(L_a + L_b) \ge (n - m)(3m - n). \tag{2}$$
+
+*Attribution and relation to `#515`.* The **second (scalar)** inequality $2(L_a + L_b) \ge (n - m)(3m - n)$ is **directly Eq. (3) of accepted submission `#515`** (Denis Titov), which holds for any $k \ge 2$ mutually orthogonal squares ($\sum_{a=1}^k L_a \ge (n-m)((k+1)m - n)/k$), specialized to $k = 2$. We record its short derivation alongside the first inequality solely for self-containedness; it is a consequence of `#515`, not an improvement over it. The **first (operator)** inequality reduces at $L_a = 0$ to `#515` Eq. (1) specialized to $t = 1$ ($2S_B^{(b)} \succeq (3m-n)I_n$, giving $S_B^{(b)} = \frac{5}{2}I_{10}$ at $n=10, m=5$ as used in accepted `#11203` by Eric·zhou) and extends that operator bound to nonzero leakage $L_a > 0$, providing the pointwise eigenvalue floor $\lambda_{\min}(S_B^{(b)}) \ge \frac{3m-n}{2} - L_a$ used in the unaligned LP relaxations of Theorem 2. (For $L_a > 0$, its scalar trace consequence $2L_b + 2(n-m)L_a \ge (n-m)(3m-n)$ is weaker than `#515` Eq. (3) at $k = 2$ whenever $n - m > 1$.)
 
 *Proof.* Pairwise orthogonality gives $\sum_{c \in [n]^2} x_a(c) P^{(b)}_c = m I_n$ (tracing the first factor against $\Pi_{V_a}$). Splitting into $B \cup E$ and $A$:
 $$\mathrm{Tr}\!\left(\Pi_{V_b}(S_B^{(b)} + S_E^{(b)})\right) = \mathrm{Tr}\!\left(\Pi_{V_b}\sum_{B\cup E} x_a P^{(b)}\right) + \mathrm{Tr}\!\left(\Pi_{V_b}\sum_{B\cup E}(1 - x_a) P^{(b)}\right).$$
 By (1), the left-hand side equals $2(m^2 - L_b) + m(n - 2m) = mn - 2L_b$. On the right-hand side, $\sum_{B\cup E} x_a P^{(b)} = m I_n - \sum_A x_a P^{(b)} \preceq m I_n$ gives first term $\le m^2$, while $\sum_{B\cup E} (1 - x_a) = L_a + (n-m)^2 - (m(n-m) - L_a) = (n-m)(n-2m) + 2L_a$ bounds the second term (since $0 \preceq \Pi_{V_b} \preceq I_n$ and $P^{(b)}_c \succeq 0$). Hence
-$$mn - 2L_b \le m^2 + (n-m)(n-2m) + 2L_a \iff 2(L_a + L_b) \ge (n-m)(3m-n).$$
+$$mn - 2L_b \le m^2 + (n-m)(n-2m) + 2L_a \iff 2(L_a + L_b) \ge (n-m)(3m-n),$$
+reproducing `#515` Eq. (3) at $k = 2$.
 For the operator lower bound, $x_a \le 1$ on $B \cup E$ and $\sum_A x_a P^{(b)} \preceq (\sum_A x_a) I_n = 2L_a I_n$ give
 $$S_B^{(b)} + S_E^{(b)} + 2L_a I_n \succeq \sum_{B\cup E} x_a P^{(b)} + \sum_A x_a P^{(b)} = m I_n.$$
-Substituting $S_E^{(b)} = (n - 2m) I_n + S_B^{(b)}$ from (1) gives $2 S_B^{(b)} + 2 L_a I_n \succeq (3m - n) I_n$, dividing by $2$ yields the first claim of (2). $\square$
-
-*(Credit: At $L_a = 0$, $2S_B^{(b)} \succeq (3m-n)I_n$ reproduces Eq. (1) of accepted submission `#515` by Denis Titov, and at $n=10, m=5$ implies $S_B^{(b)} = \frac{5}{2}I_{10}$ as used in accepted submission `#11203` by Eric·zhou.)*
+Substituting $S_E^{(b)} = (n - 2m) I_n + S_B^{(b)}$ from (1) gives $2 S_B^{(b)} + 2 L_a I_n \succeq (3m - n) I_n$; dividing by $2$ yields the first claim of (2). $\square$
 
 **Theorem 2 (Unaligned Subsquare Exclusion and Leakage Atlas).**
 1. *(Exact half-order unaligned exclusion.)* Let $n = 2m$ with $m \ge 3$ **odd** (including $n = 6, 10, 14, 18, \dots$). **No** `2-MOQLS(2m)` (hence **no** `3-MOQLS(10)`) contains a pair of $m \times m$ quantum subsquares $(R_1 \times C_1, V_1)$ in $Q^{(1)}$ and $(R_2 \times C_2, V_2)$ in $Q^{(2)}$, **even when completely unaligned** (for all $(m+1)^2$ overlap pairs $(r, c) = (|R_1 \cap R_2|, |C_1 \cap C_2|) \in \{0,\dots,m\}^2$).
@@ -81,33 +82,36 @@ Dividing by $2$ yields (3). When $m$ is odd, both $m - 2r$ and $m - 2c$ are odd 
 
 ---
 
-## Theorem 3 — Quantum Bruck–Bose Bound and Complete $m = 1..9$ Subspace-Leakage Polytope for `3-MOQLS(10)`
+## Theorem 3 — Consequences of `#515` Eq. (3) and Single-Square Rank Bound: Aligned-Subsquare Bound, Sharpness Witnesses, and Exact Dual-LP-Certified $m = 1..9$ Leakage Polytope
 
-1. *(Quantum Bruck–Bose bound.)* If a $t\text{-}\mathrm{MOQLS}(n)$ ($t \ge 2$) contains an aligned $m \times m$ quantum subsquare ($1 \le m < n$) in all $t$ squares, then $(t + 1) m \le n$.
-   - *Proof.* On $B$, $q^{(a)}_{ij} \in V_a$, so $L_a = 0$ and $x_a = 0$ on $A$. On $E$, orthogonality with $V_a \otimes V_b$ gives $\sum_E x_a x_b = 0$, hence $x_a(c) x_b(c) = 0$ for every $c \in E$ and every $a < b$. Thus $\sum_{a=1}^t x_a(c) \le 1$ pointwise on $E$. Summing over $|E| = (n-m)^2$ gives $t m(n-m) \le (n-m)^2$, i.e., $(t+1)m \le n$. $\square$
-   - *Sharpness:* Attained with exact equality by our explicit non-classical `3-MOQLS(16)` (constructed from $\mathbb{F}_{16}$ with aligned $\mathbb{F}_4 \times \mathbb{F}_4$ block rotated by $H_2 \otimes H_2$, verified in 80-dps Arb and ISO C++17).
-   - *Consequence for `PC-840`:* No `2-MOQLS(10)` has an aligned $m \times m$ subsquare for $m \in \{4,5,6,7,8,9\}$; no `3-MOQLS(10)` has one for $m \in \{3,4,5,6,7,8,9\}$ ($m = 3$ credited to `#515`).
+Every scalar lower bound in this section — $(t+1)m \le n$, `75/4`, `25`, and **every entry** of the $m = 1..9$ ($t = 3$), $m = 1..5$ ($t = 3, L_1 = 0$), and $m = 1..9$ ($t = 2$) tables — is a direct consequence of `#515` Eq. (3) ($\sum_{a=1}^k L_a \ge \frac{(n-m)((k+1)m-n)}{k}$, which holds for **any** $k \ge 2$ squares) together with the single-square rank bound $L_a \ge \max(0, (n-m)(2m-n))$. None of these scalar entries improves upon `#515` Eq. (3) when $k = 2$ and $k = 3$ are both applied. What Theorem 3 contributes beyond restating those corollaries is: (i) exact rational dual-LP certification showing zero slack above the closed-form maximum across the entire 8-octant relaxation for $m = 1..9$; (ii) an explicit non-classical sharpness witness `3-MOQLS(16)` attaining $(t+1)m = n$; and (iii) exhaustive ISO C++17 sharpness confirmation on $\mathbb{F}_8$ (`n = 8, m = 4`) for both $t = 2$ (`8`) and $t = 3$ (`12`).
 
-2. *(Summed spectral leakage bound.)* Summing Lemma 2.1 over all $\binom{t}{2}$ pairs $(a, b)$ gives
-   $$\sum_{a=1}^t L_a \ge \frac{t(n - m)(3m - n)}{4} \qquad \forall\, 1 \le m \le n - 1.$$
-   Combining with the single-square rank bound $L_a \ge \max(0, (n-m)(2m-n))$ (from $\sum_{R^c\times C} (1-x_a) = m(n-m) - L_a \le (n-m)^2$) and the 8-octant pairwise-orthogonality LP (Titov-style bound $\max(0, (t m(n-m) - (n-m)^2)/t)$) yields the complete exact-rational dual-LP-certified minimum of $L_1 + L_2 + L_3$ for **every** $m \in \{1,\dots,9\}$ at $n = 10$ (`data/results_t3.json`):
+1. *(Aligned-subsquare size bound, corollary of `#515` Eq. (3) at $k = t, L = 0$.)* If a $t\text{-}\mathrm{MOQLS}(n)$ ($t \ge 2$) contains an aligned $m \times m$ quantum subsquare ($1 \le m < n$) in all $t$ squares, then $(t + 1) m \le n$.
+   - *Proof.* Setting $k = t$ and $L = 0$ in `#515` Eq. (3) immediately gives $0 \ge (n - m)((t+1)m - n)/t$, hence $(t + 1)m \le n$ since $m < n$. (Equivalently, a direct pointwise proof notes that $x_a = 0$ on $A$ and $\sum_E x_a x_b = 0$ force $x_a(c) x_b(c) = 0$ on $E$, so $\sum_{a=1}^t x_a(c) \le 1$ on $E$ and summing over $|E| = (n-m)^2$ gives $tm(n-m) \le (n-m)^2$.) $\square$
+   - *Sharpness:* Attained with exact equality by our explicit non-classical `3-MOQLS(16)` (constructed from $\mathbb{F}_{16}$ with aligned $\mathbb{F}_4 \times \mathbb{F}_4$ block rotated by $H_2 \otimes H_2$, verified in 320-bit Arb and ISO C++17).
+   - *Consequence for `PC-840`:* No `2-MOQLS(10)` has an aligned $m \times m$ subsquare for $m \in \{4,5,6,7,8,9\}$; no `3-MOQLS(10)` has one for $m \in \{3,4,5,6,7,8,9\}$ (all immediate from `#515`).
 
-| $m$ | Exact LP $\min(L_1+L_2+L_3)$ | Titov-style bound | Pairwise spectral bound | $3\times$ single-rank bound | $\min(L_1+L_2+L_3)$ if $L_1=0$ |
+2. *(Complete $m = 1..9$ leakage polytope from `#515` Eq. (3) and single-square rank bound.)* Applying `#515` Eq. (3) with $k = 2$ to each of the $\binom{t}{2}$ pairs $(a, b)$ and summing yields
+   $$\sum_{a=1}^t L_a \ge \frac{t(n - m)(3m - n)}{4} \qquad \forall\, 1 \le m \le n - 1,$$
+   while applying `#515` Eq. (3) directly with $k = t$ yields $\sum_{a=1}^t L_a \ge (n - m)((t+1)m - n)/t$. Combining both specializations of `#515` Eq. (3) with the single-square rank bound $L_a \ge \max(0, (n-m)(2m-n))$ (from $\sum_{R^c\times C} (1-x_a) = m(n-m) - L_a \le (n-m)^2$) reproduces **every single entry** of the exact-rational dual-LP-certified minimum of $L_1 + L_2 + L_3$ for $m \in \{1,\dots,9\}$ at $n = 10$ (`data/results_t3.json`), as well as every entry for $t = 2$ (`0, 0, 0, 6, 25/2, 16, 24, 24, 16`) and $t = 3, L_1 = 0$ (`m = 1..5`):
+
+| $m$ | Exact LP $\min(L_1+L_2+L_3)$ | `#515` Eq. (3) ($k=3$) | `#515` Eq. (3) ($k=2$, pair sum) | $3\times$ single-rank bound | $\min(L_1+L_2+L_3)$ if $L_1=0$ |
 |---:|---:|---:|---:|---:|---:|
 | 1 | 0 | 0 | 0 | 0 | 0 |
 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 3 | **14/3** | 14/3 | 0 | 0 | 14/3 |
-| 4 | **12** | 12 | 9 | 0 | 12 ($L_2,L_3 \ge 6$) |
+| 3 | **14/3** | **14/3** | 0 | 0 | 14/3 |
+| 4 | **12** | **12** | 9 | 0 | 12 ($L_2,L_3 \ge 6$) |
 | 5 | **75/4** (18.75) | 50/3 (16.67) | **75/4** | 0 | **25** ($L_2,L_3 \ge 25/2$) |
 | 6 | **24** | 56/3 | **24** | **24** | infeasible |
 | 7 | **36** | 18 | 99/4 | **36** | infeasible |
 | 8 | **36** | 44/3 | 21 | **36** | infeasible |
 | 9 | **24** | 26/3 | 51/4 | **24** | infeasible |
 
-   - At $m = 3$, the full 8-octant + spectral LP reproduces `#515`'s exact value `14/3` with zero slack.
-   - At $m = 5$, our pairwise spectral floor **strictly beats** the Titov-style bound (`75/4 = 18.75 > 50/3 = 16.67`, and `25` vs `50/3` when $L_1 = 0$, a `+50%` gain). Note from the exact dual certificates (`data/results_t3.json`) that unconstrained `75/4` is already achieved by the 8-octant equality constraints alone (`y_ub = 0`, `8/12` nonzero `z_eq`), whereas the `L_1 = 0` bound `25` actively uses the pairwise spectral inequality (`2/18` nonzero `y_ub`).
-   - *Sharpness control:* On $\mathbb{F}_8$ (`n = 8, m = 4`), our exhaustive ISO C++17 scan over all $\binom{8}{4}^2 = 4900$ blocks attains **exact equality** for both $t = 2$ ($\min(L_1+L_2) = 8$, `[0, 8]`) and $t = 3$ ($\min(L_1+L_2+L_3) = 12$, `[4, 4, 4]`).
-   - *Single `4x4` subsquare at $n = 10$:* If $Q^{(1)}$ has an exact $4\times 4$ subsquare ($L_1 = 0$), Lemma 2.1 yields $S_B^{(b)} \succeq I_{10}$ (so $\mathrm{rank}(S_B^{(b)}) = 10$ and $L_b \ge 6$ for every 4D subspace $V_b$, ruling out e.g. $(L_1,L_2,L_3)=(0,2,10)$ even though $2+10=12$).
+   - For $m = 3$ and $m = 4$, `#515` Eq. (3) at $k = 3$ attains the exact LP optimum (`14/3` and `12`).
+   - For $m = 5$, `#515` Eq. (3) at $k = 2$ (summed over the 3 pairs) gives **`75/4 = 18.75`** (larger than the $k = 3$ specialization `50/3`), and when $L_1 = 0$, applying `#515` Eq. (3) at $k = 2$ to $(Q^{(1)}, Q^{(2)})$ and $(Q^{(1)}, Q^{(3)})$ directly gives $L_2 \ge 25/2$ and $L_3 \ge 25/2$, summing to **`25`**. Both values are therefore consequences of `#515` Eq. (3), and the exact dual LP certificates (`data/results_t3.json`) confirm no tighter bound exists in the 8-octant relaxation. Note also from the dual certificates that unconstrained `75/4` at $m = 5$ is already produced by the 8-octant equality constraints alone (`y_ub = 0`, `8/12` nonzero `z_eq`), whereas the $L_1 = 0$ bound `25` activates the `k = 2` inequality constraints (`2/18` nonzero `y_ub`, `1/13` nonzero `z_eq`).
+   - For $m = 6$, `#515` Eq. (3) at $k = 2$ (pair sum) and $3\times$ the single-square rank bound tie at `24`; for $m = 7, 8, 9$, the single-square rank bound (`36, 36, 24`) is tight and renders $L_1 = 0$ infeasible.
+   - *Sharpness control:* On $\mathbb{F}_8$ (`n = 8, m = 4`), our exhaustive ISO C++17 scan over all $\binom{8}{4}^2 = 4900$ blocks attains **exact equality** with `#515` Eq. (3) at $k = 2$ for both $t = 2$ ($\min(L_1+L_2) = 8$, `[0, 8]`) and $t = 3$ ($\min(L_1+L_2+L_3) = 12$, `[4, 4, 4]`, matching the $k = 2$ pair sum `12` rather than $k = 3$'s `32/3`).
+   - *Single `4x4` subsquare at $n = 10$:* If $Q^{(1)}$ has an exact $4\times 4$ subsquare ($L_1 = 0$), `#515` Eq. (1) at $t = 1$ (equivalently Lemma 2.1 at $L_1 = 0$) yields $S_B^{(b)} \succeq I_{10}$ (so $\mathrm{rank}(S_B^{(b)}) = 10$ and $L_b \ge 6$ for every 4D subspace $V_b$, also immediate from `#515` Eq. (3) at $k = 2, L_1 = 0$, ruling out e.g. $(L_1,L_2,L_3)=(0,2,10)$ even though $2+10=12$).
 
 ---
 

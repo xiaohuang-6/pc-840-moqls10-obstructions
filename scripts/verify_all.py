@@ -129,11 +129,31 @@ def check_t3(t3: dict[str, Any]) -> None:
         row = by_m[m_val]
         opt = parse_frac(row["min_L1_L2_L3"])
         assert opt == exp, f"m={m_val}: {opt} != {exp}"
-        assert row["strictly_beats_titov_style"] == (opt > parse_frac(row["titov_style_bound"]))
+        k3 = parse_frac(row["hash515_eq3_k3_bound"])
+        k2s = parse_frac(row["hash515_eq3_k2_pairwise_sum_bound"])
+        r3 = parse_frac(row["three_times_single_rank_bound"])
+        assert k3 == max(Fraction(0), Fraction(3 * m_val * (10 - m_val) - (10 - m_val) ** 2, 3))
+        assert k2s == max(Fraction(0), Fraction(3 * (10 - m_val) * (3 * m_val - 10), 4))
+        assert r3 == Fraction(3 * max(0, (10 - m_val) * (2 * m_val - 10)))
+        assert opt == max(k3, k2s, r3)
+        if opt == 0:
+            exp_src = "trivial"
+        elif opt == r3 and r3 > max(k3, k2s):
+            exp_src = "single_rank"
+        elif opt == k2s and k2s > max(k3, r3):
+            exp_src = "hash515_eq3_k2_pairwise_sum"
+        elif opt == k3 and k3 > max(k2s, r3):
+            exp_src = "hash515_eq3_k3_direct"
+        else:
+            exp_src = "tied_k2_pairwise_and_single_rank"
+        assert row["binding_bound_source"] == exp_src
         lp = build_aligned_octant_lp(10, 3, m_val)
         verify_cert_against_lp(lp, row["dual_cert"], opt)
         if m_val <= 5:
             opt0 = parse_frac(row["min_L1_L2_L3_given_L1_zero"])
+            k2_0 = parse_frac(row["hash515_eq3_k2_given_L1_zero"])
+            assert k2_0 == max(Fraction(0), Fraction((10 - m_val) * (3 * m_val - 10)))
+            assert opt0 == max(k3, k2_0)
             lp0 = build_aligned_octant_lp(10, 3, m_val, fix_L1=Fraction(0))
             verify_cert_against_lp(lp0, row["dual_cert_L1_zero"], opt0)
             if m_val == 5:
@@ -142,6 +162,11 @@ def check_t3(t3: dict[str, Any]) -> None:
     for row in t3["n10_t2_by_m"]:
         m_val = row["m"]
         opt2 = parse_frac(row["min_L1_L2"])
+        k2_d = parse_frac(row["hash515_eq3_k2_bound"])
+        r2 = parse_frac(row["two_times_single_rank_bound"])
+        assert k2_d == max(Fraction(0), Fraction((10 - m_val) * (3 * m_val - 10), 2))
+        assert r2 == Fraction(2 * max(0, (10 - m_val) * (2 * m_val - 10)))
+        assert opt2 == max(k2_d, r2)
         verify_cert_against_lp(build_aligned_octant_lp(10, 2, m_val), row["dual_cert"], opt2)
 
 
@@ -318,8 +343,8 @@ def run_tamper_tests(
     tests.append(("t3_zeroed_y_ub_dual_m5_L1_zero", lambda: check_t3(z2b)))
     z3 = copy.deepcopy(t3); z3["n10_t3_by_m"][4]["min_L1_L2_L3_given_L1_zero"] = "26"
     tests.append(("t3_inflated_m5_l1_zero", lambda: check_t3(z3)))
-    z4 = copy.deepcopy(t3); z4["n10_t3_by_m"][2]["strictly_beats_titov_style"] = True
-    tests.append(("t3_false_m3_claim_vs_titov", lambda: check_t3(z4)))
+    z4 = copy.deepcopy(t3); z4["n10_t3_by_m"][4]["binding_bound_source"] = "hash515_eq3_k3_direct"
+    tests.append(("t3_false_m5_binding_source", lambda: check_t3(z4)))
     z5 = copy.deepcopy(t3); z5["n10_t2_by_m"][4]["dual_cert"]["r_ub"][0] = "1"
     tests.append(("t3_positive_r_ub", lambda: check_t3(z5)))
     z6 = copy.deepcopy(t3); z6["quantum_bruck_bose_excluded_m_n10_t2"] = [3, 4, 5, 6, 7, 8, 9]
