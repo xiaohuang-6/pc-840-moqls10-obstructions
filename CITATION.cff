@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these proofs, dual LP certificates, or verifiers, please cite them as below."
+title: "PC-840 partial result: Support-packing coherence bounds, unaligned subsquare exclusions, spectral leakage polytopes, robust quantum Mann theorem, and certified verification atlas for 3-MOQLS(10)"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Xiao
+    affiliation: Duke University
+    orcid: "https://orcid.org/0000-0002-8680-7029"
+date-released: "2026-12-29"
+license: Apache-2.0
+repository-code: "https://github.com/xiaohuang-6/pc-840-moqls10-obstructions"
+keywords:
+  - quantum Latin squares
+  - mutually orthogonal quantum Latin squares
+  - order ten
+  - PC-840
+  - linear programming dual certificate
+  - interval arithmetic

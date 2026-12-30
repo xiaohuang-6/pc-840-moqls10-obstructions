@@ -1,0 +1,83 @@
+{
+  "all_checks_passed": true,
+  "arb_precision_bits": 320,
+  "arb_verified_constructions": [
+    {
+      "max_gram_err_upper": "3.585e-96",
+      "n": 8,
+      "name": "HanEtAl2025_Thm3.7_2MOQLS(8)",
+      "non_classical": true,
+      "t": 2
+    },
+    {
+      "max_gram_err_upper": "3.500e-95",
+      "n": 10,
+      "name": "HanEtAl2025_Thm3.7_2MOQLS(10)",
+      "non_classical": true,
+      "t": 2
+    },
+    {
+      "max_gram_err_upper": "3.500e-95",
+      "n": 11,
+      "name": "HanEtAl2025_Thm3.7_2MOQLS(11)",
+      "non_classical": true,
+      "t": 2
+    },
+    {
+      "max_gram_err_upper": "0.000e+00",
+      "n": 16,
+      "name": "Explicit_F16_F4_3MOQLS(16)_aligned_4x4",
+      "non_classical": true,
+      "t": 3
+    }
+  ],
+  "explicit_3moqls16_aligned_subsquare_indices": [
+    0,
+    1,
+    6,
+    7
+  ],
+  "f8_f2_operator_identity": {
+    "f2_nullity": 9,
+    "f2_rank": 23,
+    "general_identity": "sum_{c in S0} P_c - sum_{c in S4} P_c = (n - |R|/2) * I_n",
+    "n": 8,
+    "n10_type_4_4_4_4_rhs": "2 * I_10",
+    "nontrivial_relation_dim": 6,
+    "verified_nontrivial_basis_relations": 8
+  },
+  "han_2moqls10_classical_core_f2": {
+    "basis_types": [
+      [
+        0,
+        10,
+        10,
+        0
+      ],
+      [
+        10,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        10
+      ]
+    ],
+    "f2_nullity": 3,
+    "f2_rank": 37,
+    "n": 10,
+    "nontrivial_relation_dim": 0,
+    "trivial_nullity": 3
+  },
+  "literature_audit_summary": {
+    "audit_mode": "dynamic_from_pdf_cache",
+    "total_sources": 13,
+    "verified_sources": 13
+  },
+  "pc840_global_status": "open",
+  "theorem": "Theorem 5: Certified published-construction atlas, 3-MOQLS(16) sharpness witness, and 4-net F_2-relation identity"
+}

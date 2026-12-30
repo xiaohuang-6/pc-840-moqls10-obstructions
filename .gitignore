@@ -1,0 +1,4 @@
+cpp/pc840_crosscheck
+*.pyc
+__pycache__/
+.DS_Store

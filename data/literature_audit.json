@@ -1,0 +1,169 @@
+{
+  "all_verified": true,
+  "audit_mode": "dynamic_from_pdf_cache",
+  "records": [
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 331754,
+      "pattern_hit_counts": {
+        "Corollary 7": 3,
+        "MOQLS\\(10\\)": 2,
+        "Problem 17": 1
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "2d60d45fbc3e3d1d5f5d6cfec0f7040b6f362ba3d7c7b3e358d3fb02a6e21afe",
+      "source_id": "arXiv:2607.12933",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 441255,
+      "pattern_hit_counts": {
+        "ISOLS\\(10;\\s*3\\)": 2,
+        "Theorem 3\\.7": 1,
+        "Theorem 3\\.8": 1
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "c391a6bdd16376843085a0f2afd27b598ebcf3f9768c009f07cafefd748a6768",
+      "source_id": "arXiv:2507.20154",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 414766,
+      "pattern_hit_counts": {
+        "Lemma 23": 2,
+        "No subsquare": 1,
+        "Theorem 26": 2
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "66e43b924f8e2af79f8401f1b4008ec719c3695a388ebd4728d3e8b634a7ebcd",
+      "source_id": "arXiv:2603.02334",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 226010,
+      "pattern_hit_counts": {
+        "Lemma 2\\.2": 3,
+        "RQLS": 89,
+        "maximal cardinality": 25
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "dc525efe0fbde64d8c67972af91b761eac7b0710270b14fc0e43a3434b18ac43",
+      "source_id": "arXiv:2608.29201",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 179347,
+      "pattern_hit_counts": {
+        "full-rank": 24,
+        "maximal cardinality": 9,
+        "orthomorphism": 12
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "a40fbdcef285dbc43313ab8e7e3ff42093b4850606540b21782d768879fd7d17",
+      "source_id": "arXiv:2609.29070",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 506545,
+      "pattern_hit_counts": {
+        "Corollary 10\\.2": 2,
+        "Proposition 10\\.4": 3,
+        "good slopes": 77
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "df550f3d19aa785bdf837a2663e2696207158554033d23095bf02bc0a9545a92",
+      "source_id": "arXiv:2611.01465",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 2706133,
+      "pattern_hit_counts": {
+        "36 officers": 9,
+        "Fractional": 37,
+        "quantum Latin": 13
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "23aa97b439bf6a03a1bcd2b8ac4fab42153728c50d4d9e2a6355e08f505cbdbd",
+      "source_id": "arXiv:2610.17170",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 476773,
+      "pattern_hit_counts": {
+        "4-net": 22,
+        "Proposition 1": 3,
+        "Theorem 2": 2
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "59f10e7dd6daac7770a0c7a9a9b0542236bb8c69e88b329b2913153442a184e4",
+      "source_id": "arXiv:2509.09633",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 872575,
+      "pattern_hit_counts": {
+        "3MOLS\\(10\\)": 3,
+        "CaDiCaL": 17,
+        "Euler": 82
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "d1a1a10e7e6dad4fe70ea33f4f618f7ca0480d641fb09969cac6c3fb1c1462fc",
+      "source_id": "arXiv:2605.02132",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 552661,
+      "pattern_hit_counts": {
+        "MOLS": 142,
+        "Theorem 2\\.1": 1,
+        "order 10": 3
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "016de82e0f35361ba2d45191aad0fd5a2b42d75f3d8c978b2103606e099153bb",
+      "source_id": "arXiv:2611.16299",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 471299,
+      "pattern_hit_counts": {
+        "MCDQLS": 52,
+        "complete mapping": 20,
+        "diagonal": 80
+      },
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "dc0264f5ef2c2678de118500ee9c26554394b9d19f3da2dd8e182f84961b8c63",
+      "source_id": "arXiv:2606.27758",
+      "text_extracted": true
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 13532968,
+      "pattern_hit_counts": {},
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "bc8ee8fc5648b574dc8e994eb7d27b7ef213e1873a2204e4060cc3613e15760b",
+      "source_id": "arXiv:2508.04777",
+      "text_extracted": false
+    },
+    {
+      "checked_by_calculation": true,
+      "file_size_bytes": 743799,
+      "pattern_hit_counts": {},
+      "pdf_magic": "%PDF-",
+      "pdf_sha256": "ad12fc63671dffc5e1a4915dd22a0f8a9d70b87d781c6a196da39fd34641de4a",
+      "source_id": "arXiv:1708.05946",
+      "text_extracted": false
+    }
+  ],
+  "total_sources": 13,
+  "verified_sources": 13
+}

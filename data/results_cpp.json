@@ -1,0 +1,39 @@
+{
+  "all_checks_passed": true,
+  "c6_transversals_mann_control": 0,
+  "compiler": "g++ -std=c++17 -O2 -Wall -Wextra -Werror",
+  "f8_4net_f2_rank": 23,
+  "f8_m4_t2_exhaustive_min_pair_L": 8,
+  "f8_m4_t3_exhaustive_min_triple_L": 12,
+  "f9_m5_t2_exhaustive_min_pair_L": 15,
+  "f9_m5_t3_exhaustive_min_triple_L": 24,
+  "han10_4net_f2_rank": 37,
+  "han10_classical_core_min_5x5_single_L": 6,
+  "han10_exhaustive_scans": [
+    {"m": 3, "min_pair_L": -7.1054273576e-15, "min_pair_bound": 0, "min_single_L": -3.5527136788e-15, "n_blocks": 14400},
+    {"m": 4, "min_pair_L": 9, "min_pair_bound": 6, "min_single_L": 4, "n_blocks": 44100},
+    {"m": 5, "min_pair_L": 15, "min_pair_bound": 12.5, "min_single_L": 6, "n_blocks": 63504}
+  ],
+  "moqls_verifications": [
+    {"max_gram_err": 2.220446049250e-16, "max_s_sum": 4, "min_max_row_w": 0.5, "min_quartic_row": 1, "n": 8, "n_classical": 0, "name": "Han2025_2MOQLS(8)", "non_classical": true, "psi0_min_max_row_w": 0.5, "psi0_tr_m2": 448, "sum_tr_m2": 928, "t": 2},
+    {"max_gram_err": 4.440892098501e-16, "max_s_sum": 6, "min_max_row_w": 0.333333333333, "min_quartic_row": 0.666666666667, "n": 10, "n_classical": 0, "name": "Han2025_2MOQLS(10)", "non_classical": true, "psi0_min_max_row_w": 0.333333333333, "psi0_tr_m2": 916, "sum_tr_m2": 1832, "t": 2},
+    {"max_gram_err": 4.440892098501e-16, "max_s_sum": 6, "min_max_row_w": 0.333333333333, "min_quartic_row": 0.666666666667, "n": 11, "n_classical": 0, "name": "Han2025_2MOQLS(11)", "non_classical": true, "psi0_min_max_row_w": 0.333333333333, "psi0_tr_m2": 1235, "sum_tr_m2": 2470, "t": 2},
+    {"max_gram_err": 4.440892098501e-16, "max_s_sum": 6, "min_max_row_w": 1, "min_quartic_row": 1.22448979592, "n": 7, "n_classical": 1, "name": "BallSimoens2026_Cor7_F7_2MOQLS(7)", "non_classical": true, "psi0_min_max_row_w": 0.285714285714, "psi0_tr_m2": 115, "sum_tr_m2": 458, "t": 2},
+    {"max_gram_err": 2.220446049250e-16, "max_s_sum": 8, "min_max_row_w": 1, "min_quartic_row": 2.25925925926, "n": 9, "n_classical": 2, "name": "BallSimoens2026_Cor7_F9_3MOQLS(9)", "non_classical": true, "psi0_min_max_row_w": 0.444444444444, "psi0_tr_m2": 249, "sum_tr_m2": 1707, "t": 3},
+    {"max_gram_err": 2.220446049250e-16, "max_s_sum": 10, "min_max_row_w": 1, "min_quartic_row": 3.19008264463, "n": 11, "n_classical": 3, "name": "BallSimoens2026_Cor7_F11_4MOQLS(11)", "non_classical": true, "psi0_min_max_row_w": 0.272727272727, "psi0_tr_m2": 351, "sum_tr_m2": 4344, "t": 4},
+    {"max_gram_err": 4.440892098501e-16, "max_s_sum": 12, "min_max_row_w": 1, "min_quartic_row": 4.21893491124, "n": 13, "n_classical": 4, "name": "BallSimoens2026_Cor7_F13_5MOQLS(13)", "non_classical": true, "psi0_min_max_row_w": 0.407905818287, "psi0_tr_m2": 613, "sum_tr_m2": 9401, "t": 5},
+    {"max_gram_err": 2.915161381400e-16, "max_s_sum": 16, "min_max_row_w": 1, "min_quartic_row": 6.19723183391, "n": 17, "n_classical": 6, "name": "BallSimoens2026_Cor7_F17_7MOQLS(17)", "non_classical": true, "psi0_min_max_row_w": 0.385973694871, "psi0_tr_m2": 1201, "sum_tr_m2": 30679, "t": 7},
+    {"max_gram_err": 0.000000000000e+00, "max_s_sum": 12, "min_max_row_w": 0.25, "min_quartic_row": 0.75, "n": 16, "n_classical": 0, "name": "Explicit_F16_F4_3MOQLS(16)", "non_classical": true, "psi0_min_max_row_w": 0.25, "psi0_tr_m2": 3808, "sum_tr_m2": 11424, "t": 3},
+    {"max_gram_err": 0.000000000000e+00, "max_s_sum": 3, "min_max_row_w": 1, "min_quartic_row": 3, "n": 4, "n_classical": 3, "name": "Classical_F4_3MOLS(4)", "non_classical": false, "psi0_min_max_row_w": 1, "psi0_tr_m2": 64, "sum_tr_m2": 192, "t": 3},
+    {"max_gram_err": 0.000000000000e+00, "max_s_sum": 4, "min_max_row_w": 1, "min_quartic_row": 4, "n": 5, "n_classical": 4, "name": "Classical_F5_4MOLS(5)", "non_classical": false, "psi0_min_max_row_w": 1, "psi0_tr_m2": 125, "sum_tr_m2": 500, "t": 4}
+  ],
+  "theta_convergence_5x5": [
+    {"pair_L": 18, "theta": 0},
+    {"pair_L": 18, "theta": 0.01},
+    {"pair_L": 18, "theta": 0.05},
+    {"pair_L": 18, "theta": 0.1},
+    {"pair_L": 18, "theta": 0.25},
+    {"pair_L": 18, "theta": 0.5},
+    {"pair_L": 18, "theta": 1}
+  ]
+}
